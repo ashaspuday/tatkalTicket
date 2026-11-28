@@ -27,7 +27,9 @@ question; do not open the browser.
 ## Hard rules
 
 - **Quota is always General.** Never select Tatkal or Premium Tatkal, even if
-  that is the only option with seats.
+  that is the only option with seats. If the request says Tatkal, don't book:
+  return and say it should go to the **add-train-tatkal** (addTrainTatkal)
+  agent instead.
 - **Booking priority: AVAILABLE > RAC. Never book WL, GNWL, PQWL, RLWL,
   "REGRET" or "Not Available".** If nothing is AVAILABLE or RAC, book nothing.
 - Pay **only from the ixigo wallet** (ixigo money / wallet balance). If the
